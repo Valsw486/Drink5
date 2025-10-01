@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Профиль</title>
+</head>
+<body>
+    <h2>Страница профиля</h2>
+    <p>Добро пожаловать, {{ user.username }}!</p>
+    <p>Эта страница доступна только авторизованным пользователям.</p>
+    <a href="{% url 'users:logout' %}">Выйти</a>
+</body>
+</html>
